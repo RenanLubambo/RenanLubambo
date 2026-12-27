@@ -1,12 +1,20 @@
 <!--
   Renan Lubambo | Professional GitHub Profile
-  Version: 1.0.0
+  Version: 1.1.0
 -->
+
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/RenanLubambo/RenanLubambo/main/assets/banner.svg"
+    alt="Renan Lubambo Executive Minimalist Banner"
+    width="100%"
+  />
+</p>
 
 <h1 align="center">Renan Lubambo</h1>
 
 <h3 align="center">
-  Software Development & Business Solutions
+  Software Development &amp; Business Solutions
 </h3>
 
 <p align="center">
@@ -21,14 +29,11 @@
 
 ## About Me
 
-I am a Computer Science student with professional experience
-in commercial management, business development and technology.
+I am a Computer Science student with professional experience in commercial management, business development and technology.
 
-My focus is on developing software solutions that connect
-business strategy, operational efficiency and technology.
+My focus is on developing software solutions that connect business strategy, operational efficiency and technology.
 
-I believe technology should not only solve technical problems,
-but also create measurable business value.
+I believe technology should not only solve technical problems, but also create measurable business value.
 
 Based in Rio de Janeiro, Brazil.
 
@@ -70,8 +75,7 @@ Based in Rio de Janeiro, Brazil.
 | Institutional Websites | Corporate digital presence |
 | Financial Management | Financial planning and personal management |
 
-Commercial and proprietary repositories remain private
-to protect intellectual property and client confidentiality.
+Commercial and proprietary repositories remain private to protect intellectual property and client confidentiality.
 
 ## Engineering Principles
 
@@ -93,8 +97,7 @@ to protect intellectual property and client confidentiality.
 
 ## Connect With Me
 
-Open to professional networking, technology discussions
-and business collaboration.
+Open to professional networking, technology discussions and business collaboration.
 
 [GitHub Profile](https://github.com/RenanLubambo)
 
