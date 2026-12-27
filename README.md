@@ -1,6 +1,6 @@
 <!--
   Renan Lubambo | Professional GitHub Profile
-  Version: 1.1.0
+  Version: 1.2.0
 -->
 
 <p align="center">
@@ -49,21 +49,9 @@ Based in Rio de Janeiro, Brazil.
 
 ## Technology Stack
 
-### Languages & Frameworks
-
-`TypeScript` `JavaScript` `Python` `HTML` `CSS`
-
-`Next.js` `React` `Node.js` `Tailwind CSS`
-
-### Database & Infrastructure
-
-`PostgreSQL` `Prisma ORM` `Neon`
-
-### Development & Automation
-
-`Git` `GitHub` `VS Code`
-
-`Google Apps Script` `Google Sheets`
+<p align="center">
+  <img src="./assets/technology-stack.svg" alt="Languages: TypeScript, JavaScript, Python, HTML5, CSS3. Frameworks and runtime: Next.js, React, Node.js, Tailwind CSS. Database and infrastructure: PostgreSQL, Prisma ORM, Neon. Development and automation: Git, GitHub, VS Code, Google Apps Script, Google Sheets." width="100%" />
+</p>
 
 ## Selected Projects
 
