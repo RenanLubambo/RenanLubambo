@@ -1,51 +1,25 @@
 <!--
   Renan Lubambo | Professional GitHub Profile
-  Version: 1.2.0
+  Version: 1.3.0
 -->
 
 <p align="center">
-  <img
-    src="https://raw.githubusercontent.com/RenanLubambo/RenanLubambo/main/assets/banner.svg"
-    alt="Renan Lubambo Executive Minimalist Banner"
-    width="100%"
-  />
+  <img src="./assets/banner.svg" alt="Renan Lubambo — Software Development, Business Solutions and Commercial Intelligence. Connecting technology and business. Rio de Janeiro, Brazil." width="100%" />
 </p>
-
-<h1 align="center">Renan Lubambo</h1>
-
-<h3 align="center">
-  Software Development &amp; Business Solutions
-</h3>
-
-<p align="center">
-  Technology · Strategy · Commercial Intelligence
-</p>
-
-<p align="center">
-  <i>Connecting technology and business.</i>
-</p>
-
----
 
 ## About Me
 
 I am a Computer Science student with professional experience in commercial management, business development and technology.
 
-My focus is on developing software solutions that connect business strategy, operational efficiency and technology.
-
-I believe technology should not only solve technical problems, but also create measurable business value.
-
-Based in Rio de Janeiro, Brazil.
+I focus on building software that connects business strategy, operational efficiency and technology, with the goal of creating measurable business value.
 
 ## Core Competencies
 
-- Software Development
-- Business Management Systems
-- Commercial Intelligence & CRM
-- Business Process Automation
-- Software Architecture
-- Sales Operations & Strategy
-- Data-Driven Decision Making
+**Technology & Architecture** — Software development, software architecture and business management systems.
+
+**Business Strategy & Operations** — Business process automation and data-driven decision making.
+
+**Commercial Intelligence** — CRM, sales operations and commercial strategy.
 
 ## Technology Stack
 
@@ -55,33 +29,36 @@ Based in Rio de Janeiro, Brazil.
 
 ## Selected Projects
 
-| Project Area | Business Application |
-| :--- | :--- |
-| Enterprise Platforms | Business management and operational efficiency |
-| Commercial CRM | Lead, opportunity and sales pipeline management |
-| Commercial Automation | Workflow automation and sales intelligence |
-| Institutional Websites | Corporate digital presence |
-| Financial Management | Financial planning and personal management |
+Selected areas of work, presented without disclosing proprietary code or client information.
+
+> **Enterprise Platforms**  
+> Business management systems focused on operational efficiency.
+
+> **Commercial CRM**  
+> Lead, opportunity and sales pipeline management.
+
+> **Commercial Automation**  
+> Workflow automation and sales intelligence.
+
+> **Institutional Websites**  
+> Corporate digital presence and business-oriented web development.
+
+> **Financial Management**  
+> Financial planning and personal management systems.
 
 Commercial and proprietary repositories remain private to protect intellectual property and client confidentiality.
 
 ## Engineering Principles
 
-- Business-oriented software development
-- Modular and scalable architecture
+- Business-oriented software development and modular architecture
 - Security and privacy by design
-- Technical documentation and traceability
-- Version control and continuous improvement
-- Structured testing and validation
-- Long-term maintainability
+- Technical documentation, traceability and version control
+- Structured testing, validation and continuous improvement
+- Scalability and long-term maintainability
 
 ## Professional Development
 
-- Computer Science
-- Software Engineering & Architecture
-- Business Management
-- Commercial Intelligence
-- Artificial Intelligence & Automation
+Computer Science · Software Engineering & Architecture · Business Management · Commercial Intelligence · Artificial Intelligence & Automation
 
 ## Connect With Me
 
@@ -91,10 +68,4 @@ Open to professional networking, technology discussions and business collaborati
 
 ---
 
-<p align="center">
-  <b>Technology. Strategy. Business.</b>
-</p>
-
-<p align="center">
-  Building solutions with purpose.
-</p>
+<p align="center"><b>Technology. Strategy. Business.</b><br />Building solutions with purpose.</p>
