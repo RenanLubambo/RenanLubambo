@@ -1,113 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="890" viewBox="0 0 760 890" role="img" aria-labelledby="title desc">
-  <title id="title">Technology Stack — Renan Lubambo</title>
-  <desc id="desc">Languages: TypeScript, JavaScript, Python, HTML5, CSS3; Frameworks &amp; Runtime: Next.js, React, Node.js, Tailwind CSS; Database &amp; Infrastructure: PostgreSQL, Prisma ORM, Neon; Development &amp; Automation: Git, GitHub, VS Code, Google Apps Script, Google Sheets. Custom typographic icons, not official brand logos.</desc>
-  <rect x="1" y="1" width="758" height="888" rx="18" fill="#101B2B" stroke="#30445B" stroke-width="2"/>
-  <g font-family="Arial, Helvetica, sans-serif">
-  <text x="24" y="50" fill="#D8E4F1" font-size="29" font-weight="600">Languages</text>
-  <g transform="translate(24 66)">
-    <rect width="344" height="54" rx="9" fill="#162334" stroke="#33465C"/>
-    <rect x="9" y="8" width="40" height="38" rx="7" fill="#60A5FA" fill-opacity=".14"/>
-    <text x="29" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#60A5FA">TS</text>
-    <text x="59" y="35" font-size="28" font-weight="500" fill="#F0F6FC">TypeScript</text>
-  </g>
-  <g transform="translate(380 66)">
-    <rect width="344" height="54" rx="9" fill="#162334" stroke="#33465C"/>
-    <rect x="9" y="8" width="40" height="38" rx="7" fill="#F7DF1E" fill-opacity=".14"/>
-    <text x="29" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#F7DF1E">JS</text>
-    <text x="59" y="35" font-size="28" font-weight="500" fill="#F0F6FC">JavaScript</text>
-  </g>
-  <g transform="translate(24 128)">
-    <rect width="344" height="54" rx="9" fill="#162334" stroke="#33465C"/>
-    <rect x="9" y="8" width="40" height="38" rx="7" fill="#76B8EB" fill-opacity=".14"/>
-    <text x="29" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#76B8EB">Py</text>
-    <text x="59" y="35" font-size="28" font-weight="500" fill="#F0F6FC">Python</text>
-  </g>
-  <g transform="translate(380 128)">
-    <rect width="344" height="54" rx="9" fill="#162334" stroke="#33465C"/>
-    <rect x="9" y="8" width="40" height="38" rx="7" fill="#F1855D" fill-opacity=".14"/>
-    <text x="29" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#F1855D">5</text>
-    <text x="59" y="35" font-size="28" font-weight="500" fill="#F0F6FC">HTML5</text>
-  </g>
-  <g transform="translate(24 190)">
-    <rect width="344" height="54" rx="9" fill="#162334" stroke="#33465C"/>
-    <rect x="9" y="8" width="40" height="38" rx="7" fill="#60A5FA" fill-opacity=".14"/>
-    <text x="29" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#60A5FA">3</text>
-    <text x="59" y="35" font-size="28" font-weight="500" fill="#F0F6FC">CSS3</text>
-  </g>
-  <text x="24" y="296" fill="#D8E4F1" font-size="29" font-weight="600">Frameworks &amp; Runtime</text>
-  <g transform="translate(24 312)">
-    <rect width="344" height="54" rx="9" fill="#162334" stroke="#33465C"/>
-    <rect x="9" y="8" width="40" height="38" rx="7" fill="#E2E8F0" fill-opacity=".14"/>
-    <text x="29" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#E2E8F0">N</text>
-    <text x="59" y="35" font-size="28" font-weight="500" fill="#F0F6FC">Next.js</text>
-  </g>
-  <g transform="translate(380 312)">
-    <rect width="344" height="54" rx="9" fill="#162334" stroke="#33465C"/>
-    <rect x="9" y="8" width="40" height="38" rx="7" fill="#61DAFB" fill-opacity=".14"/>
-    <g transform="translate(29 27)" fill="none" stroke="#61DAFB" stroke-width="1.4"><ellipse rx="15" ry="5.5"/><ellipse rx="15" ry="5.5" transform="rotate(60)"/><ellipse rx="15" ry="5.5" transform="rotate(120)"/><circle r="2.3" fill="#61DAFB" stroke="none"/></g>
-    <text x="59" y="35" font-size="28" font-weight="500" fill="#F0F6FC">React</text>
-  </g>
-  <g transform="translate(24 374)">
-    <rect width="344" height="54" rx="9" fill="#162334" stroke="#33465C"/>
-    <rect x="9" y="8" width="40" height="38" rx="7" fill="#8CC84B" fill-opacity=".14"/>
-    <text x="29" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#8CC84B">JS</text>
-    <text x="59" y="35" font-size="28" font-weight="500" fill="#F0F6FC">Node.js</text>
-  </g>
-  <g transform="translate(380 374)">
-    <rect width="344" height="54" rx="9" fill="#162334" stroke="#33465C"/>
-    <rect x="9" y="8" width="40" height="38" rx="7" fill="#38BDF8" fill-opacity=".14"/>
-    <text x="29" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#38BDF8">≈</text>
-    <text x="59" y="35" font-size="28" font-weight="500" fill="#F0F6FC">Tailwind CSS</text>
-  </g>
-  <text x="24" y="480" fill="#D8E4F1" font-size="29" font-weight="600">Database &amp; Infrastructure</text>
-  <g transform="translate(24 496)">
-    <rect width="344" height="54" rx="9" fill="#162334" stroke="#33465C"/>
-    <rect x="9" y="8" width="40" height="38" rx="7" fill="#8DB8E4" fill-opacity=".14"/>
-    <text x="29" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#8DB8E4">PG</text>
-    <text x="59" y="35" font-size="28" font-weight="500" fill="#F0F6FC">PostgreSQL</text>
-  </g>
-  <g transform="translate(380 496)">
-    <rect width="344" height="54" rx="9" fill="#162334" stroke="#33465C"/>
-    <rect x="9" y="8" width="40" height="38" rx="7" fill="#CBD5E1" fill-opacity=".14"/>
-    <text x="29" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#CBD5E1">P</text>
-    <text x="59" y="35" font-size="28" font-weight="500" fill="#F0F6FC">Prisma ORM</text>
-  </g>
-  <g transform="translate(24 558)">
-    <rect width="344" height="54" rx="9" fill="#162334" stroke="#33465C"/>
-    <rect x="9" y="8" width="40" height="38" rx="7" fill="#34D399" fill-opacity=".14"/>
-    <text x="29" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#34D399">N</text>
-    <text x="59" y="35" font-size="28" font-weight="500" fill="#F0F6FC">Neon</text>
-  </g>
-  <text x="24" y="664" fill="#D8E4F1" font-size="29" font-weight="600">Development &amp; Automation</text>
-  <g transform="translate(24 680)">
-    <rect width="344" height="54" rx="9" fill="#162334" stroke="#33465C"/>
-    <rect x="9" y="8" width="40" height="38" rx="7" fill="#F47B62" fill-opacity=".14"/>
-    <text x="29" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#F47B62">G</text>
-    <text x="59" y="35" font-size="28" font-weight="500" fill="#F0F6FC">Git</text>
-  </g>
-  <g transform="translate(380 680)">
-    <rect width="344" height="54" rx="9" fill="#162334" stroke="#33465C"/>
-    <rect x="9" y="8" width="40" height="38" rx="7" fill="#E2E8F0" fill-opacity=".14"/>
-    <text x="29" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#E2E8F0">GH</text>
-    <text x="59" y="35" font-size="28" font-weight="500" fill="#F0F6FC">GitHub</text>
-  </g>
-  <g transform="translate(24 742)">
-    <rect width="344" height="54" rx="9" fill="#162334" stroke="#33465C"/>
-    <rect x="9" y="8" width="40" height="38" rx="7" fill="#60A5FA" fill-opacity=".14"/>
-    <text x="29" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#60A5FA">VS</text>
-    <text x="59" y="35" font-size="28" font-weight="500" fill="#F0F6FC">VS Code</text>
-  </g>
-  <g transform="translate(380 742)">
-    <rect width="344" height="54" rx="9" fill="#162334" stroke="#33465C"/>
-    <rect x="9" y="8" width="40" height="38" rx="7" fill="#83ACF8" fill-opacity=".14"/>
-    <text x="29" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#83ACF8">AS</text>
-    <text x="59" y="35" font-size="28" font-weight="500" fill="#F0F6FC">Google Apps Script</text>
-  </g>
-  <g transform="translate(24 804)">
-    <rect width="344" height="54" rx="9" fill="#162334" stroke="#33465C"/>
-    <rect x="9" y="8" width="40" height="38" rx="7" fill="#57C990" fill-opacity=".14"/>
-    <text x="29" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#57C990">GS</text>
-    <text x="59" y="35" font-size="28" font-weight="500" fill="#F0F6FC">Google Sheets</text>
-  </g>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="701" viewBox="0 0 760 701" role="img" aria-labelledby="title desc">
+<title id="title">Technology Stack — Renan Lubambo</title>
+<desc id="desc">Languages: TypeScript, JavaScript, Python, HTML5, CSS3; Frameworks &amp; Runtime: Next.js, React, Node.js, Tailwind CSS; Database &amp; Infrastructure: PostgreSQL, Prisma ORM, Neon; Development &amp; Automation: Git, GitHub, VS Code, Google Apps Script, Google Sheets. Custom icons.</desc>
+<rect x="1" y="1" width="758" height="699" rx="16" fill="#101B2B" stroke="#30445B" stroke-width="2"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="22" y="43" font-size="27" font-weight="600" fill="#D8E4F1">Languages</text>
+<g transform="translate(22 54)"><rect width="354" height="43" rx="7" fill="#162334" stroke="#33465C"/><rect x="7" y="6" width="36" height="31" rx="6" fill="#60A5FA" fill-opacity=".14"/><text x="25" y="28" text-anchor="middle" font-size="19" font-weight="700" fill="#60A5FA">TS</text><text x="53" y="29" font-size="25" fill="#F0F6FC">TypeScript</text></g>
+<g transform="translate(384 54)"><rect width="354" height="43" rx="7" fill="#162334" stroke="#33465C"/><rect x="7" y="6" width="36" height="31" rx="6" fill="#F7DF1E" fill-opacity=".14"/><text x="25" y="28" text-anchor="middle" font-size="19" font-weight="700" fill="#F7DF1E">JS</text><text x="53" y="29" font-size="25" fill="#F0F6FC">JavaScript</text></g>
+<g transform="translate(22 103)"><rect width="354" height="43" rx="7" fill="#162334" stroke="#33465C"/><rect x="7" y="6" width="36" height="31" rx="6" fill="#76B8EB" fill-opacity=".14"/><text x="25" y="28" text-anchor="middle" font-size="19" font-weight="700" fill="#76B8EB">Py</text><text x="53" y="29" font-size="25" fill="#F0F6FC">Python</text></g>
+<g transform="translate(384 103)"><rect width="354" height="43" rx="7" fill="#162334" stroke="#33465C"/><rect x="7" y="6" width="36" height="31" rx="6" fill="#F1855D" fill-opacity=".14"/><text x="25" y="28" text-anchor="middle" font-size="19" font-weight="700" fill="#F1855D">5</text><text x="53" y="29" font-size="25" fill="#F0F6FC">HTML5</text></g>
+<g transform="translate(22 152)"><rect width="354" height="43" rx="7" fill="#162334" stroke="#33465C"/><rect x="7" y="6" width="36" height="31" rx="6" fill="#60A5FA" fill-opacity=".14"/><text x="25" y="28" text-anchor="middle" font-size="19" font-weight="700" fill="#60A5FA">3</text><text x="53" y="29" font-size="25" fill="#F0F6FC">CSS3</text></g>
+<text x="22" y="237" font-size="27" font-weight="600" fill="#D8E4F1">Frameworks &amp; Runtime</text>
+<g transform="translate(22 248)"><rect width="354" height="43" rx="7" fill="#162334" stroke="#33465C"/><rect x="7" y="6" width="36" height="31" rx="6" fill="#E2E8F0" fill-opacity=".14"/><text x="25" y="28" text-anchor="middle" font-size="19" font-weight="700" fill="#E2E8F0">N</text><text x="53" y="29" font-size="25" fill="#F0F6FC">Next.js</text></g>
+<g transform="translate(384 248)"><rect width="354" height="43" rx="7" fill="#162334" stroke="#33465C"/><rect x="7" y="6" width="36" height="31" rx="6" fill="#61DAFB" fill-opacity=".14"/><g transform="translate(25 22)" fill="none" stroke="#61DAFB" stroke-width="1.4"><ellipse rx="13" ry="5"/><ellipse rx="13" ry="5" transform="rotate(60)"/><ellipse rx="13" ry="5" transform="rotate(120)"/><circle r="2" fill="#61DAFB" stroke="none"/></g><text x="53" y="29" font-size="25" fill="#F0F6FC">React</text></g>
+<g transform="translate(22 297)"><rect width="354" height="43" rx="7" fill="#162334" stroke="#33465C"/><rect x="7" y="6" width="36" height="31" rx="6" fill="#8CC84B" fill-opacity=".14"/><text x="25" y="28" text-anchor="middle" font-size="19" font-weight="700" fill="#8CC84B">JS</text><text x="53" y="29" font-size="25" fill="#F0F6FC">Node.js</text></g>
+<g transform="translate(384 297)"><rect width="354" height="43" rx="7" fill="#162334" stroke="#33465C"/><rect x="7" y="6" width="36" height="31" rx="6" fill="#38BDF8" fill-opacity=".14"/><text x="25" y="28" text-anchor="middle" font-size="19" font-weight="700" fill="#38BDF8">≈</text><text x="53" y="29" font-size="25" fill="#F0F6FC">Tailwind CSS</text></g>
+<text x="22" y="382" font-size="27" font-weight="600" fill="#D8E4F1">Database &amp; Infrastructure</text>
+<g transform="translate(22 393)"><rect width="354" height="43" rx="7" fill="#162334" stroke="#33465C"/><rect x="7" y="6" width="36" height="31" rx="6" fill="#8DB8E4" fill-opacity=".14"/><text x="25" y="28" text-anchor="middle" font-size="19" font-weight="700" fill="#8DB8E4">PG</text><text x="53" y="29" font-size="25" fill="#F0F6FC">PostgreSQL</text></g>
+<g transform="translate(384 393)"><rect width="354" height="43" rx="7" fill="#162334" stroke="#33465C"/><rect x="7" y="6" width="36" height="31" rx="6" fill="#CBD5E1" fill-opacity=".14"/><text x="25" y="28" text-anchor="middle" font-size="19" font-weight="700" fill="#CBD5E1">P</text><text x="53" y="29" font-size="25" fill="#F0F6FC">Prisma ORM</text></g>
+<g transform="translate(22 442)"><rect width="354" height="43" rx="7" fill="#162334" stroke="#33465C"/><rect x="7" y="6" width="36" height="31" rx="6" fill="#34D399" fill-opacity=".14"/><text x="25" y="28" text-anchor="middle" font-size="19" font-weight="700" fill="#34D399">N</text><text x="53" y="29" font-size="25" fill="#F0F6FC">Neon</text></g>
+<text x="22" y="527" font-size="27" font-weight="600" fill="#D8E4F1">Development &amp; Automation</text>
+<g transform="translate(22 538)"><rect width="354" height="43" rx="7" fill="#162334" stroke="#33465C"/><rect x="7" y="6" width="36" height="31" rx="6" fill="#F47B62" fill-opacity=".14"/><text x="25" y="28" text-anchor="middle" font-size="19" font-weight="700" fill="#F47B62">G</text><text x="53" y="29" font-size="25" fill="#F0F6FC">Git</text></g>
+<g transform="translate(384 538)"><rect width="354" height="43" rx="7" fill="#162334" stroke="#33465C"/><rect x="7" y="6" width="36" height="31" rx="6" fill="#E2E8F0" fill-opacity=".14"/><text x="25" y="28" text-anchor="middle" font-size="19" font-weight="700" fill="#E2E8F0">GH</text><text x="53" y="29" font-size="25" fill="#F0F6FC">GitHub</text></g>
+<g transform="translate(22 587)"><rect width="354" height="43" rx="7" fill="#162334" stroke="#33465C"/><rect x="7" y="6" width="36" height="31" rx="6" fill="#60A5FA" fill-opacity=".14"/><text x="25" y="28" text-anchor="middle" font-size="19" font-weight="700" fill="#60A5FA">VS</text><text x="53" y="29" font-size="25" fill="#F0F6FC">VS Code</text></g>
+<g transform="translate(384 587)"><rect width="354" height="43" rx="7" fill="#162334" stroke="#33465C"/><rect x="7" y="6" width="36" height="31" rx="6" fill="#83ACF8" fill-opacity=".14"/><text x="25" y="28" text-anchor="middle" font-size="19" font-weight="700" fill="#83ACF8">AS</text><text x="53" y="29" font-size="25" fill="#F0F6FC">Google Apps Script</text></g>
+<g transform="translate(22 636)"><rect width="354" height="43" rx="7" fill="#162334" stroke="#33465C"/><rect x="7" y="6" width="36" height="31" rx="6" fill="#57C990" fill-opacity=".14"/><text x="25" y="28" text-anchor="middle" font-size="19" font-weight="700" fill="#57C990">GS</text><text x="53" y="29" font-size="25" fill="#F0F6FC">Google Sheets</text></g>
+</g>
 </svg>
